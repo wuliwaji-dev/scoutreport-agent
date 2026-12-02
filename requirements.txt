@@ -1,0 +1,3 @@
+# ScoutReport Agent uses ONLY the Python 3 standard library.
+# There are no third-party dependencies to install.
+# Requires: Python 3.10+
